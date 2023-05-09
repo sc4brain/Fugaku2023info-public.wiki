@@ -13,8 +13,8 @@ Webブラウザから並列計算機システムを利用するためのWebポ�
 チェックポイント/リスタートツール  <br>
 -[利用者支援ツール 使用手引書](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/support_tool/)  
  リソース量　ユーザー管理　　<br>
--[プリポスト環境 利用手引書](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/pps-slurm/) 
-  -ユーザホーム領域と共通化
-  -大メモリ環境とＧＰＵ環境あり
+-[プリポスト環境 利用手引書](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/pps-slurm/)  
+  -ユーザホーム領域と共通化  
+  -大メモリ環境とＧＰＵ環境あり  
 
 -WebAPI利用手引書
