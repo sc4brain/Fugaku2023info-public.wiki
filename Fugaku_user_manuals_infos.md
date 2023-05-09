@@ -9,7 +9,7 @@
  Linux コンテナ実装　　　<br>
 -[富岳Open OnDemandガイド](https://riken-rccs.github.io/ondemand_fugaku/index_ja.html) (Update: Nov. 4th, 2022)
 Webブラウザから並列計算機システムを利用するためのWebポータル。富岳の計算ノードとプリポスト環境の両方に対応。 <br> 
-[VeloC利用ガイド ](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/VeloC_Guide/)   
+-[VeloC利用ガイド ](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/VeloC_Guide/)   
 チェックポイント/リスタートツール  <br>
 -[利用者支援ツール 使用手引書](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/support_tool/)  
  リソース量　ユーザー管理　　<br>
