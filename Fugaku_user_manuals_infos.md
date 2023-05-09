@@ -3,7 +3,7 @@
 -[富岳 可視化ガイド](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/viz/)   
 -[富岳 高速転送ガイド](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/high_speed_io_guide/)   
 -[富岳VPN接続設定手順](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/vpn_guide/)   
-計算ノード！へのVPN接続　<br>　
+計算ノード！へのVPN接続　<br>
 -[富岳 AIフレームワーク 利用ガイド ](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/FugakuAIGuide/)   
 -[富岳における SingularityPRO 利用法 ](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/use_singularity_pro_provisional/)  (Update: Apr. 6th, 2022)
  Linux コンテナ実装　　　<br>
@@ -17,4 +17,4 @@ Webブラウザから並列計算機システムを利用するためのWebポ�
   -ユーザホーム領域と共通化
   -大メモリ環境とＧＰＵ環境あり
 
-WebAPI利用手引書
+-WebAPI利用手引書
