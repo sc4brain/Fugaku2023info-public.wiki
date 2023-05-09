@@ -1,1 +1,1 @@
-[home]
+fugaku login info
