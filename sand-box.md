@@ -1,3 +1,3 @@
 いろいろ書いて試すためのページ<br>
-[[home]]
-[how_to_use_github wiki](https://github.com/sc4brain/Fugaku2023info-public/wiki/how_to_use_github-wiki)
+[[home]]<br>
+[how_to_use_github wiki](https://github.com/sc4brain/Fugaku2023info-public/wiki/how_to_use_github-wiki)  
