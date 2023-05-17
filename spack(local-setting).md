@@ -1,6 +1,10 @@
 # 参考ページ　　<br>
+富岳マニュアル<br>
 https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/FugakuSpackGuide/intro.html　<br>
+abxiマニュアル<br>
 https://docs.abci.ai/ja/tips/spack/　<br>　
+富岳にdonkeycarパッケージをインストールする<br>
+https://qiita.com/hara2dev/items/3a3c3a314708033eca83<br>
 # 概要
 [Spack](https://spack.io/)とは、Lawrence Livermore National Laboratoryで開発されている高性能計算向けのソフトウェアパッケージ管理システムです。 Spackを使うことにより、同一ソフトウェアをバージョン、設定、コンパイラを様々に変えて複数ビルドし、切り替えて使うことができます。<br>
 # 導入　　<br>
