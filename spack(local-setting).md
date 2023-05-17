@@ -1,6 +1,6 @@
-#参考ページ　　<br>
+♯ 参考ページ　　<br>
 https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/FugakuSpackGuide/intro.html　<br>　
-＃導入　　<br>
+＃ 導入　　<br>
 
 basedir 　　<br>
 ~/work/localspack　　<br>
