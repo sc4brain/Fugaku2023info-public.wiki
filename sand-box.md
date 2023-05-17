@@ -1,3 +1,25 @@
 いろいろ書いて試すためのページ<br>
 [[home]]<br>
 [how_to_use_github wiki](https://github.com/sc4brain/Fugaku2023info-public/wiki/how_to_use_github-wiki)  
+https://notepm.jp/help/how-to-markdown <br>
+# 見出し1です
+## 見出し2です
+### 見出し3です
+#### 見出し4です
+
+これは **太字** です。
+これは __太字__ です。
+これは *斜体* です。
+これは _斜体_ です。
+これは ~~訂正線~~です。
+
+> これは引用です。
+> これは引用です。これは引用です。
+コードブロック　<br>
+ ```
+  void hello()
+  {
+      console.log("Hello World!");
+  }
+これは `code` です。　<br>
+これは<span style="color: red; ">赤文字</span>です<br>
