@@ -1,5 +1,6 @@
-♯ 参考ページ　　<br>
-https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/FugakuSpackGuide/intro.html　<br>　
+# 参考ページ　　<br>
+https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/FugakuSpackGuide/intro.html　<br>
+https://docs.abci.ai/ja/tips/spack/　<br>　
 # 導入　　<br>
 
 basedir 　　<br>
