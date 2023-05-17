@@ -17,3 +17,22 @@ spack compilers　　<br>
 して富士通コンパイラとGCCが表示されることを確認　　<br>
 
 ＃設定　　<br>
+~/.spackを作成　（700ならOK）
+~/.spack/upstreams.yaml 
+に
+upstreams:
+  spack-public-instance:
+    install_tree: /vol0004/apps/oss/spack/opt/spack
+を設定
+. ~/work/localspack/spack/share/spack/setup-env.sh
+でspack環境へ。
+spack repo add /vol0004/apps/oss/spack/var/spack/repos/local
+> ~/.spackに repos.yamlが追加される
+
+~/.spack/linux　フォルダを作成
+cp /vol0004/apps/oss/spack/etc/spack/packages.yaml ~/.spack/linux/
+logout >login後
+もう一度
+. ~/work/localspack/spack/share/spack/setup-env.sh
+でspack環境にはいって状態確認
+
