@@ -4,5 +4,5 @@ https://rioyokotalab.github.io/python-supercomputer/　　
 Pythonのパッケージ管理システムpipの使い方<br>
 https://note.nkmk.me/python-pip-usage/  
 
-♯ ノウハウ
+♯ ノウハウ<br>
 pip3 install --user ＜packege ＞は可能　　
