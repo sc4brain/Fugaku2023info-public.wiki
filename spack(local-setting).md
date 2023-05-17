@@ -33,6 +33,6 @@ spack repo add /vol0004/apps/oss/spack/var/spack/repos/local
 cp /vol0004/apps/oss/spack/etc/spack/packages.yaml ~/.spack/linux/
 logout >login後
 もう一度
-. ~/work/localspack/spack/share/spack/setup-env.sh
+. ~/work/localspack/spack/share/spack/setup-env.sh　（このコマンドはスクリプトとして保存しておくべき）
 でspack環境にはいって状態確認
 
