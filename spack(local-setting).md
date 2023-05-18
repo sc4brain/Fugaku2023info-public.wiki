@@ -47,3 +47,12 @@ logout >login後
 でspack環境にはいって状態確認
 
 # 使用方法
+指定方法
+ハッシュ
+ /に続いてハッシュを指定  
+ spack uninstall /ffwtsvk
+名前  
+名前@ヴァージョン%コンパイラ  
+例 openmpi@4.1.3 %gcc@12.2.0   
+
+
