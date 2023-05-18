@@ -5,6 +5,12 @@ abxiマニュアル<br>
 https://docs.abci.ai/ja/tips/spack/　<br>　
 富岳にdonkeycarパッケージをインストールする<br>
 https://qiita.com/hara2dev/items/3a3c3a314708033eca83<br>
+
+パッケージマネージャspackについて調べる．<br>
+https://zenn.dev/hishinuma_t/articles/package_spack  
+spackを使った再現可能な環境の構築① [spack environment]<br>
+https://www.nabe-intl.co.jp/takeruboost/spack%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E5%86%8D%E7%8F%BE%E5%8F%AF%E8%83%BD%E3%81%AA%E7%92%B0%E5%A2%83%E3%81%AE%E6%A7%8B%E7%AF%89%E2%91%A0-spack-environment/<br>
+
 # 概要
 [Spack](https://spack.io/)とは、Lawrence Livermore National Laboratoryで開発されている高性能計算向けのソフトウェアパッケージ管理システムです。 Spackを使うことにより、同一ソフトウェアをバージョン、設定、コンパイラを様々に変えて複数ビルドし、切り替えて使うことができます。<br>
 # 導入　　<br>
