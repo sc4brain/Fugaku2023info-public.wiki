@@ -3,6 +3,9 @@
 https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/FugakuSpackGuide/intro.html　<br>
 abxiマニュアル<br>
 https://docs.abci.ai/ja/tips/spack/　<br>　
+富士通マニュアル
+https://doc.cloud.global.fujitsu.com/lib/common/jp/hpc-user-manual/Spack/
+
 富岳にdonkeycarパッケージをインストールする<br>
 https://qiita.com/hara2dev/items/3a3c3a314708033eca83<br>
 
