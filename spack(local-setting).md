@@ -50,8 +50,8 @@ logout >login後
 指定方法
 ハッシュ
  /に続いてハッシュを指定  
- spack uninstall /ffwtsvk　　
-spack load lammps /vr5iwt5　　
+spack uninstall /ffwtsvk  
+spack load lammps /vr5iwt5  
 名前  
 名前@ヴァージョン%コンパイラ  
 例 openmpi@4.1.3 %gcc@12.2.0   
