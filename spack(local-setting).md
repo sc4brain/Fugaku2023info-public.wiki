@@ -20,7 +20,7 @@ cd spack　で　　<br>
 spack compilers　　<br>
 して富士通コンパイラとGCCが表示されることを確認　　<br>
 
-＃設定　　<br>
+＃ 設定　　<br>
 ~/.spackを作成　（700ならOK）
 ~/.spack/upstreams.yaml 
 に
@@ -40,3 +40,4 @@ logout >login後
 . ~/work/localspack/spack/share/spack/setup-env.sh　（このコマンドはスクリプトとして保存しておくべき）
 でspack環境にはいって状態確認
 
+# 使用方法
