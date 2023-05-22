@@ -1,3 +1,4 @@
+[[富岳利用者ポータル|https://www.fugaku.r-ccs.riken.jp/]]<br>
 -[富岳 Spack利用ガイド](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/FugakuSpackGuide/)   
 個人用のソフトウェア環境構築用ソフトウェア  
 -[富岳 可視化ガイド](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/viz/)   
