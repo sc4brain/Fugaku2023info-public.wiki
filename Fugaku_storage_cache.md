@@ -1,1 +1,1 @@
--[8.2.4. 共通ファイル配布機能 (llio_transfer)]>(https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/use_latest/LayeredStorageAndLLIO/TheSecondLayerStrage.html?highlight=transfer)
+-[8.2.4. 共通ファイル配布機能 (llio_transfer)](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/use_latest/LayeredStorageAndLLIO/TheSecondLayerStrage.html?highlight=transfer)
