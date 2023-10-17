@@ -6,8 +6,13 @@
 # キャッシュによる先読み  
 - 事前準備  
 -- **容量**  第2階層ストレージのキャッシュ領域 = 87GiB - (ノード内テンポラリ領域 + 共有テンポラリ領域)なので未設定なら87 GB使える  
-- **ファイル配布**  llio_transferで対象fileをひとつずつ指定  
+- 配布　　
+-- **ファイル配布**  llio_transferで対象fileをひとつずつ指定  
     'yourPATH=/your/folder'  
     'yourexe=nrniv -mpi'  
     llio_transfer ${CACHEPATH}/${yourexe}  
+--　**フォルダ配布**  /home/system/tool/dir_transfer で　フォルダ指定（複数指定可能）  
+　　　　/home/system/tool/dir_transfer -l ./log  ./libA ./libB　　
+ディレクトリ ./libA および ./libB が転送され、ログが ./log 配下に出力されます。　　
+
 
