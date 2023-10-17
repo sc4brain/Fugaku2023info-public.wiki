@@ -6,3 +6,7 @@
 # キャッシュによる先読み  
 - 事前準備  
 -- **容量**  第2階層ストレージのキャッシュ領域 = 87GiB - (ノード内テンポラリ領域 + 共有テンポラリ領域)なので未設定なら87 GB使える  
+- ファイル配布  
+    'yourPATH=/your/folder'  
+    'yourexe=nrniv -mpi' 
+    llio_transfer ${CACHEPATH}/${yourexe}  
