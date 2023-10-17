@@ -12,7 +12,8 @@
     'yourexe=nrniv -mpi'  
     llio_transfer ${CACHEPATH}/${yourexe}  
 --　**フォルダ配布**  /home/system/tool/dir_transfer で　フォルダ指定（複数指定可能）  
-　　　　/home/system/tool/dir_transfer -l ./log  ./libA ./libB　　
+    /home/system/tool/dir_transfer -l ./log  ./libA ./libB　　
 ディレクトリ ./libA および ./libB が転送され、ログが ./log 配下に出力されます。　　
+　　
 
 
