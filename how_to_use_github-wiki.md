@@ -1,4 +1,4 @@
-  *links  <br>
+ # links  <br>
 [[GitHub WikiとDiscussionsのご紹介|https://na7log.com/github-wiki-and-discussion/]]<br>
 [[GitHub Wikiの使い方 – サイドバーを編集する方法【階層表示も】|https://howpon.com/8514#:~:text=%E3%82%B5%E3%82%A4%E3%83%89%E3%83%90%E3%83%BC%E3%81%AEWiki%E3%81%AE,%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%82%82%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%80%82]]<br>
 [【超入門】Markdown記法の使い方 （サンプル付き）](https://tech-blog.rakus.co.jp/entry/20200624/markdown)
