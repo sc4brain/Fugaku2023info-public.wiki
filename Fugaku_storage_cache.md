@@ -13,9 +13,9 @@
     llio_transfer ${CACHEPATH}/${yourexe}  
 --　**フォルダ配布**  /home/system/tool/dir_transfer で　フォルダ指定（複数指定可能）  
 '/home/system/tool/dir_transfer -l ./log  ./libA ./libB'  
-ディレクトリ ./libA および ./libB が転送され、ログが ./log 配下に出力されます。　　
+ディレクトリ ./libA および ./libB が転送され、ログが ./log 配下に出力されます。  
 　　
-### キャッシュ動作の制御
+### キャッシュ動作の制御  
  
 --llio sio-read-cache={on|off}’　読みこみキャッシュ（同一ファイルノード内で複数回読み込むときは有効´  
 --llio async-close={on|off}　書き込み時の非同期すると動作が高速化（同一ファイルの読み書きがある場合はオフにすべき)  
