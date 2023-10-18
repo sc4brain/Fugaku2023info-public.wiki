@@ -10,3 +10,16 @@
 1. ジョブ終了後、LLIO性能情報が出力されていることを確認します。  
 '例) <jobname>.<jobid>.llio_perf'  
 1. LLIO性能情報から各領域の状況を確認します  
+#### [8.5. 留意事項](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/use_latest/LayeredStorageAndLLIO/LLIOconsiderpoints.html#llioconsiderpoints)  
+- ジョブが同時にopenする最大ファイル数は、LLIOが提供する3つの領域の合計で、1,024 * (ジョブが使用する計算ノード数)以下  
+-l lio_transferで転送し共有ファイルとして利用する場合は、異なるファイルとしてカウント
+- 同一のファイルを複数の計算ノードからopenする場合は、計算ノード数によらず1ファイルとしてカウント  
+- 同一ファイルを利用するプロセスが存在するノード数7,000以下にする  
+- 同一ファイルを利用するプロセスの総数が28,000以下にする  
+#### [8.5.1.2. ファイルの WRITE について](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/use_latest/LayeredStorageAndLLIO/LLIOconsiderpoints.html#id7)[¶](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/use_latest/LayeredStorageAndLLIO/LLIOconsiderpoints.html#write)  
+- 1つのディレクトリ配下に作成するファイル・ディレクトリの数は、10万個まで
+  -同時に作成を行う場合は、1000個まで  
+  
+    例) 1000 ランクごとにディレクトリを変えて出力する指定  
+    mpiexec -stdout-proc ./%/1000R/%j.stdout \  
+    -stderr-proc ./%/1000R/%j.stderr ./a.out
