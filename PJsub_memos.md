@@ -47,4 +47,6 @@
 　　[_LNlogin]$ ls -F output.jobid/0/  
   stderr.1.0 stderr.1.1 ... stderr.1.999  
   stdout.1.0 stdout.1.1 ... stdout.1.999  
+####♯ 参照  
 [6.4.3. 大規模ジョブ実行時の標準出力／標準エラー出力の指定について](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/use_0.9/MPI/HowToSpecifyStdoutStderrForHugeJobs.html)  
+[6.4.1. 標準出力／標準エラー出力／標準入力の指定方法](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/use_0.9/MPI/HowToSpecifyStdoutStderrStdin.html)  
