@@ -29,9 +29,22 @@
 - 標準出力指定 '-o filename' or  --out xxx  
 - 標準エラー出力指定　-e filename or -err xxx  
 - 標準エラー出力を標準出力に向けます '-j'  
+- stats出力先　--spath  
 -meta文字
   - ジョブID %j  
-  - ジョブ名 %n  
-例　
+  - ジョブ名 %n 
+　- ランク番号　%r (ただし　spawnないとき）  
+  - %/Nr ランク番号やspawn番号を数値N単位で切り捨て
+例　1
 ’$ pjsub -o '%j[%b].stdout' -e '%j[%b].stderr'’  
 
+ここではジョブIDごとのディレクトリに1000ランクごとにディレクトリを変えて出力する例を示します。:
+例　2
+    export PLE_MPI_STD_EMPTYFILE=off # 標準出力/標準エラー出力への出力がない場合はファイルを作成しない  
+    mpiexec -stdout-proc ./output.%j/%/1000r/stdout -stderr-proc ./output.%j/%/1000r/stderr ./a.out  
+  [_LNlogin]$ ls -F output.jobid/  
+    0/  1000/  2000/  3000/  ...  
+　　[_LNlogin]$ ls -F output.jobid/0/  
+  stderr.1.0 stderr.1.1 ... stderr.1.999  
+  stdout.1.0 stdout.1.1 ... stdout.1.999  
+[6.4.3. 大規模ジョブ実行時の標準出力／標準エラー出力の指定について](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/use_0.9/MPI/HowToSpecifyStdoutStderrForHugeJobs.html)  
