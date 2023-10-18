@@ -6,7 +6,7 @@
 
 ####  [8.6. I/Oのプロファイリング](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/use_latest/LayeredStorageAndLLIO/IOprofiling.html#i-o)  
 - 8.6.1. LLIO性能情報
-1. ジョブ投入時に--llio perfオプションを指定してジョブ実行します。
-1. ジョブ終了後、LLIO性能情報が出力されていることを確認します。
-'例) <jobname>.<jobid>.llio_perf'
-1. LLIO性能情報から各領域の状況を確認します
+1. ジョブ投入時に--llio perfオプションを指定してジョブ実行します。  
+1. ジョブ終了後、LLIO性能情報が出力されていることを確認します。  
+'例) <jobname>.<jobid>.llio_perf'  
+1. LLIO性能情報から各領域の状況を確認します  
