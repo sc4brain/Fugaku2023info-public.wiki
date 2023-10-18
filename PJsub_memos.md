@@ -38,8 +38,7 @@
 例　1
 ’$ pjsub -o '%j[%b].stdout' -e '%j[%b].stderr'’  
 
-ここではジョブIDごとのディレクトリに1000ランクごとにディレクトリを変えて出力する例を示します。:
-例　2
+例　2  
     export PLE_MPI_STD_EMPTYFILE=off # 標準出力/標準エラー出力への出力がない場合はファイルを作成しない  
     mpiexec -stdout-proc ./output.%j/%/1000r/stdout -stderr-proc ./output.%j/%/1000r/stderr ./a.out  
   [_LNlogin]$ ls -F output.jobid/  
