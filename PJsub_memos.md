@@ -40,7 +40,8 @@
 
 例　2  
     export PLE_MPI_STD_EMPTYFILE=off # 標準出力/標準エラー出力への出力がない場合はファイルを作成しない  
-    mpiexec -stdout-proc ./output.%j/%/1000r/stdout -stderr-proc ./output.%j/%/1000r/stderr ./a.out  
+    mpiexec -stdout-proc ./output.%j/%/1000r/stdout -stderr-proc  
+    ./output.%j/%/1000r/stderr ./a.out  
   [_LNlogin]$ ls -F output.jobid/  
     0/  1000/  2000/  3000/  ...  
 　　[_LNlogin]$ ls -F output.jobid/0/  
