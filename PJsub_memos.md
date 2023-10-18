@@ -23,3 +23,15 @@
     例) 1000 ランクごとにディレクトリを変えて出力する指定  
     mpiexec -stdout-proc ./%/1000R/%j.stdout \  
     -stderr-proc ./%/1000R/%j.stderr ./a.out
+
+#### [ジョブ運用ソフトウェア エンドユーザ向けガイド](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/manuals/jos/j2ul-2534-01z0.pdf)  
+##### 2.3.2.10バッチジョブの標準出力、標準エラー出力ファイルの指定  
+- 標準出力指定 '-o filename' or  --out xxx  
+- 標準エラー出力指定　-e filename or -err xxx  
+- 標準エラー出力を標準出力に向けます '-j'  
+-meta文字
+  - ジョブID %j  
+  - ジョブ名 %n  
+例　
+’$ pjsub -o '%j[%b].stdout' -e '%j[%b].stderr'’  
+
