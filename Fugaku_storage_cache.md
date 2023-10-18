@@ -9,7 +9,7 @@
   - **ノード内テンポラリ領域** 'pjsub --llio localtmp-size=XGi'で指定  
     - パス名は、ジョブ内で環境変数${PJM_LOCALTMP}により参照できます    
   - **共有テンポラリ領域** 'pjsub --llio sharedtmp-size' で指定
-     - パス名は、ジョブ内で環境変数${PJM_SHAREDTMP}により参照できます 
+     - パス名は、ジョブ内で環境変数${PJM_SHAREDTMP}により参照できます  
   -　テンポラリ領域はjob終了後には内容は消えるので必要ならその前にcpすること  
 
 - 配布　　
