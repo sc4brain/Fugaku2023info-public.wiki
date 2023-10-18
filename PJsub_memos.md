@@ -22,7 +22,7 @@
   
     例) 1000 ランクごとにディレクトリを変えて出力する指定  
     mpiexec -stdout-proc ./%/1000R/%j.stdout \  
-    -stderr-proc ./%/1000R/%j.stderr ./a.out
+    -stderr-proc ./%/1000R/%j.stderr ./a.out  
 
 #### [ジョブ運用ソフトウェア エンドユーザ向けガイド](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/manuals/jos/j2ul-2534-01z0.pdf)  
 ##### 2.3.2.10バッチジョブの標準出力、標準エラー出力ファイルの指定  
