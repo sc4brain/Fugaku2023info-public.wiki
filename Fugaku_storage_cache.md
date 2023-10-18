@@ -11,6 +11,7 @@
   - **共有テンポラリ領域** 'pjsub --llio sharedtmp-size' で指定
      - パス名は、ジョブ内で環境変数${PJM_SHAREDTMP}により参照できます  
   - テンポラリ領域はjob終了後には内容は消えるので必要ならその前にcpすること  
+　　-tmpfsは上記とは違って実行時RAMdisk　参照は[3.4.5.2. tmpfs領域の利用方法](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/use_1.08/UsageRules/index.html#id33)  
 
 - 配布　　
  - **ファイル配布**  llio_transferで対象fileをひとつずつ指定  
