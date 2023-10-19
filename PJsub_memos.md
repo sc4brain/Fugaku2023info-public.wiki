@@ -43,6 +43,7 @@
   - ジョブ名 %n 
 　- ランク番号　%r (ただし　spawnないとき）  
   - %/Nr ランク番号やspawn番号を数値N単位で切り捨て  
+
 - 例　1  
 ’$ pjsub -o '%j[%b].stdout' -e '%j[%b].stderr'’  
 
