@@ -1,4 +1,4 @@
-GitHubを使うために必要なgit初期設定・GitHubアカウント作成等設定手順
+GitHubを使うために必要なgit初期設定・GitHubアカウント作成等設定手順  
 https://gktechblog.com/blg078/
 
 
