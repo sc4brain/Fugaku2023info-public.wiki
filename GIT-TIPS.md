@@ -5,6 +5,10 @@ https://gktechblog.com/blg078/
 Git 演習  
 https://github.com/kaityo256/github
 
+Gitでソースを消す方法  
+https://qiita.com/yoichi22/items/71272835ebc3d1b57241  
+git clean のオプションについてのまとめ  
+https://gotohayato.com/content/104/  
 
 
 Git、GitHubを教える時に使いたい資料まとめ  
