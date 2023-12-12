@@ -61,6 +61,7 @@ spack load lammps /vr5iwt5  <br>
 名前  <br>
 名前%コンパイラ@ヴァージョン　<br>
 例 openmpi@4.1.3 %gcc@12.2.0   <br>
+
 ## public instanceでの使用  <br>
 $ spack find -x 利用可能なソフトの一覧<br>
 $ spack find --deps 詳細情報表示<br>
