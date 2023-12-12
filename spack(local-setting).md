@@ -1,6 +1,6 @@
 # 参考ページ　　<br>
-富岳マニュアル<br>
-https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/FugakuSpackGuide/intro.html　<br>
+[富岳マニュアル](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/FugakuSpackGuide/intro.html)<br>
+<br>
 abxiマニュアル<br>
 https://docs.abci.ai/ja/tips/spack/　<br>　
 富士通マニュアル
