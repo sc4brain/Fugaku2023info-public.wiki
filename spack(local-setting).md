@@ -53,7 +53,7 @@ logout >login後
 でspack環境にはいって状態確認
 
 # 使用方法
-## 指定方法
+## ソフト名指定方法
 ハッシュ
  /に続いてハッシュを指定  <br>
 spack uninstall /ffwtsvk  <br>
@@ -61,6 +61,8 @@ spack load lammps /vr5iwt5  <br>
 名前  <br>
 名前%コンパイラ@ヴァージョン　<br>
 例 openmpi@4.1.3 %gcc@12.2.0   <br>
+Variants 指定　name=<value> <br>
+例　spack load screen arch=linux-rhel8-a64fx<br>
 
 ## public instanceでの使用  <br>
 $ spack find -x 利用可能なソフトの一覧<br>
