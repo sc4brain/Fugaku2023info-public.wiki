@@ -53,13 +53,24 @@ logout >login後
 でspack環境にはいって状態確認
 
 # 使用方法
-指定方法
+## 指定方法
 ハッシュ
- /に続いてハッシュを指定  
-spack uninstall /ffwtsvk  
-spack load lammps /vr5iwt5  
-名前  
-名前@ヴァージョン%コンパイラ  
-例 openmpi@4.1.3 %gcc@12.2.0   
+ /に続いてハッシュを指定  <br>
+spack uninstall /ffwtsvk  <br>
+spack load lammps /vr5iwt5  <br>
+名前  <br>
+名前%コンパイラ@ヴァージョン　<br>
+例 openmpi@4.1.3 %gcc@12.2.0   <br>
+## public instanceでの使用  <br>
+$ spack find -x 利用可能なソフトの一覧<br>
+$ spack find --deps 詳細情報表示<br>
+$ spack find --long　依存関係の違いのみ表示<br>
+$ spack load  利用可能にする（パスの改変）<br>
+$spack unload  利用不能にする（追加パスの削除）<br>
 
+## local instance での新しいインストール関連 <br>
+$ spack list インストール可能なソフトのリスト<br>
+$ spack info 詳細情報の表示<br>
+$ spack install インストール<br>
+$ spack uninstall アンインストール<br>
 
