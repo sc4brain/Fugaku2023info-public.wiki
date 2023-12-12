@@ -3,7 +3,7 @@
 <br>
 [abxiマニュアル](https://docs.abci.ai/ja/tips/spack/)<br>
 　<br>　
-[富士通マニュアル](https://doc.cloud.global.fujitsu.com/lib/common/jp/hpc-user-manual/Spack/)
+[富士通マニュアル](https://doc.cloud.global.fujitsu.com/lib/common/jp/hpc-user-manual/Spack/)  
 [spack 公式](https://spack.readthedocs.io/ja/latest/index.html)  
 
 富岳にdonkeycarパッケージをインストールする<br>
