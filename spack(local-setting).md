@@ -6,15 +6,15 @@
 # 導入
 ## installまで
 <details>
-basedir 　　<br>
-~/work/localspack　　<br>
-で<br>
-git clone https://github.com/RIKEN-RCCS/spack.git　　<br>
-cd spack　で　　<br>
-~/worklocals packk/spackに移動　<br>　
- git checkout fugaku-v0.17.0　　<br>
-. ./share/spack/setup-env.sh (参考ページはパスが間違っている)　　<br>
-spack compilers　　<br>
+>basedir 　　<br>
+>~/work/localspack　　<br>
+>で<br>
+>git clone https://github.com/RIKEN-RCCS/spack.git　　<br>
+>cd spack　で　　<br>
+>~/worklocals packk/spackに移動　<br>　
+> git checkout fugaku-v0.17.0　　<br>
+>. ./share/spack/setup-env.sh (参考ページはパスが間違っている)　　<br>
+>spack compilers　　<br>
 して富士通コンパイラとGCCが表示されることを確認　　<br>
 </details>
 ## settingまで
