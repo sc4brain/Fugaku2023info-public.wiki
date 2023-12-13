@@ -4,10 +4,11 @@
 # 概要
 [Spack](https://spack.io/)とは、Lawrence Livermore National Laboratoryで開発されている高性能計算向けのソフトウェアパッケージ管理システムです。 Spackを使うことにより、同一ソフトウェアをバージョン、設定、コンパイラを様々に変えて複数ビルドし、切り替えて使うことができます。<br>
 # 導入　　<br>
-
+## installまで
+<details>
 basedir 　　<br>
 ~/work/localspack　　<br>
-で 　　
+で<br>
 git clone https://github.com/RIKEN-RCCS/spack.git　　<br>
 cd spack　で　　<br>
 ~/worklocals packk/spackに移動　<br>　
@@ -15,16 +16,17 @@ cd spack　で　　<br>
 . ./share/spack/setup-env.sh (参考ページはパスが間違っている)　　<br>
 spack compilers　　<br>
 して富士通コンパイラとGCCが表示されることを確認　　<br>
-
-＃ 設定　　<br>
-~/.spackを作成　（700ならOK）
-~/.spack/upstreams.yaml 
-に
-upstreams:
-  spack-public-instance:
-    install_tree: /vol0004/apps/oss/spack/opt/spack
-を設定
-. ~/work/localspack/spack/share/spack/setup-env.sh
+</details>
+## 設定　　<br>
+<details>
+~/.spackを作成　（700ならOK)<br>
+~/.spack/upstreams.yaml <br>
+に<br>
+upstreams:<br>
+  spack-public-instance:<br>
+    install_tree: /vol0004/apps/oss/spack/opt/spack<br>
+を設定<br>
+. ~/work/localspack/spack/share/spack/setup-env.sh<br>
 でspack環境へ。
 spack repo add /vol0004/apps/oss/spack/var/spack/repos/local
 > ~/.spackに repos.yamlが追加される
@@ -35,7 +37,7 @@ logout >login後
 もう一度
 . ~/work/localspack/spack/share/spack/setup-env.sh　（このコマンドはスクリプトとして保存しておくべき）
 でspack環境にはいって状態確認
-
+</details>
 # 使用方法
 ## ソフト名指定方法
 ハッシュ
