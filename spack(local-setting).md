@@ -84,5 +84,8 @@ $ spack uninstall アンインストール<br>
   
 [spackを使った再現可能な環境の構築① [spack environment]](https://www.nabe-intl.co.jp/takeruboost/spack%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E5%86%8D%E7%8F%BE%E5%8F%AF%E8%83%BD%E3%81%AA%E7%92%B0%E5%A2%83%E3%81%AE%E6%A7%8B%E7%AF%89%E2%91%A0-spack-environment/)<br>
 <br>
-https://www.exa-corp.co.jp/technews/download/EVF2021_2-3.pdf<br>
+[富岳の使い方～富岳で機械学習～株式会社エクサ堀 扶](https://www.exa-corp.co.jp/technews/download/EVF2021_2-3.pdf)
+2021年10月20日 新規作成
+2021年10月28日 第4版
+<br>
 <br>
