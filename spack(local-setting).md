@@ -66,9 +66,11 @@ Variants 指定　name=<value> <br>
 例　spack load screen arch=linux-rhel8-a64fx<br>
 
 ## public instanceでの使用  <br>
-$ spack find -x 利用可能なソフトの一覧<br>
-$ spack find --deps 詳細情報表示<br>
-$ spack find --long　依存関係の違いのみ表示<br>
+[spack find options](https://spack.readthedocs.io/ja/latest/command_index.html?highlight=find%20#spack-find)<br>
+ $ spack find -x 利用可能なソフトの一覧<br>
+ $ spack find -d --deps 詳細情報表示<br>
+ $ spack find -l --long　依存関係の違いのみ表示<br>
+
 $ spack load  利用可能にする（パスの改変）<br>
 $spack unload  利用不能にする（追加パスの削除）<br>
 
