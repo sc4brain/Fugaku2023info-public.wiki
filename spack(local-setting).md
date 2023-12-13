@@ -11,8 +11,8 @@
 <br>
 [パッケージマネージャspackについて調べる．](https://zenn.dev/hishinuma_t/articles/package_spack)<br>
   
-spackを使った再現可能な環境の構築① [spack environment]<br>
-https://www.nabe-intl.co.jp/takeruboost/spack%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E5%86%8D%E7%8F%BE%E5%8F%AF%E8%83%BD%E3%81%AA%E7%92%B0%E5%A2%83%E3%81%AE%E6%A7%8B%E7%AF%89%E2%91%A0-spack-environment/<br>
+[spackを使った再現可能な環境の構築① [spack environment]](https://www.nabe-intl.co.jp/takeruboost/spack%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E5%86%8D%E7%8F%BE%E5%8F%AF%E8%83%BD%E3%81%AA%E7%92%B0%E5%A2%83%E3%81%AE%E6%A7%8B%E7%AF%89%E2%91%A0-spack-environment/)<br>
+<br>
 https://www.exa-corp.co.jp/technews/download/EVF2021_2-3.pdf<br>
 https://github.com/coolerking/spack_tutorial_v0.16.2_jpn<br>
 
