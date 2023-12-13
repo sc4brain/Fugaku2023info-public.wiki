@@ -17,6 +17,7 @@ cd spack　で　　<br>
 spack compilers　　<br>
 して富士通コンパイラとGCCが表示されることを確認　　<br>
 </details>
+<br>
 ## 設定
 <details>
 ~/.spackを作成　（700ならOK)<br>
