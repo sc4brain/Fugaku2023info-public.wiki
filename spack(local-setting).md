@@ -6,6 +6,7 @@
 [富士通マニュアル](https://doc.cloud.global.fujitsu.com/lib/common/jp/hpc-user-manual/Spack/)  <br>
 [spack 公式](https://spack.readthedocs.io/ja/latest/index.html)  
 <br>
+[git-repo(Spack 公式ドキュメント v0.16.2 をもとにチュートリアルの翻訳)](https://github.com/coolerking/spack_tutorial_v0.16.2_jpn)<br>
 ## blog系<br>
 [富岳にdonkeycarパッケージをインストールする](https://qiita.com/hara2dev/items/3a3c3a314708033eca83)<br>
 <br>
@@ -14,7 +15,7 @@
 [spackを使った再現可能な環境の構築① [spack environment]](https://www.nabe-intl.co.jp/takeruboost/spack%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E5%86%8D%E7%8F%BE%E5%8F%AF%E8%83%BD%E3%81%AA%E7%92%B0%E5%A2%83%E3%81%AE%E6%A7%8B%E7%AF%89%E2%91%A0-spack-environment/)<br>
 <br>
 https://www.exa-corp.co.jp/technews/download/EVF2021_2-3.pdf<br>
-https://github.com/coolerking/spack_tutorial_v0.16.2_jpn<br>
+<br>
 
 
 # 概要
