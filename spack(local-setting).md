@@ -53,11 +53,11 @@ Variants 指定　name=<value> <br>
 
 ## public instanceでの使用  <br>
 [spack find options](https://spack.readthedocs.io/ja/latest/command_index.html?highlight=find%20#spack-find)<br>
- $ spack find -x --explicit 利用可能なソフトの一覧<br>
- $ spack find -d --deps 詳細情報表示<br>
- $ spack find -l --long　依存関係の違いのみ表示<br>
- $ spack find -f --show-flags compilerフラグ表示<br>
- $ spack find -dfl のような表記も可能<br>
+-$ spack find -x --explicit 利用可能なソフトの一覧<br>
+-$ spack find -d --deps 詳細情報表示<br>
+-$ spack find -l --long　依存関係の違いのみ表示<br>
+-$ spack find -f --show-flags compilerフラグ表示<br>
+-$ spack find -dfl のような表記も可能<br>
 $ spack load  利用可能にする（パスの改変）<br>
 $spack unload  利用不能にする（追加パスの削除）<br>
 
