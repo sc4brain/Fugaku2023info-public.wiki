@@ -3,7 +3,7 @@
 
 # 概要
 [Spack](https://spack.io/)とは、Lawrence Livermore National Laboratoryで開発されている高性能計算向けのソフトウェアパッケージ管理システムです。 Spackを使うことにより、同一ソフトウェアをバージョン、設定、コンパイラを様々に変えて複数ビルドし、切り替えて使うことができます。<br>
-# 導入　　<br>
+# 導入
 ## installまで
 <details>
 basedir 　　<br>
@@ -17,7 +17,7 @@ cd spack　で　　<br>
 spack compilers　　<br>
 して富士通コンパイラとGCCが表示されることを確認　　<br>
 </details>
-## 設定　　<br>
+## 設定
 <details>
 ~/.spackを作成　（700ならOK)<br>
 ~/.spack/upstreams.yaml <br>
