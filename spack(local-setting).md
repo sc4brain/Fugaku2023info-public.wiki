@@ -18,7 +18,7 @@
 して富士通コンパイラとGCCが表示されることを確認　　<br>
 </details>
 ## settingまで
-## setting
+
 <details>
 ~/.spackを作成　（700ならOK)<br>
 ~/.spack/upstreams.yaml <br>
