@@ -1,4 +1,4 @@
--[プロファイラ使用手引書]>(https://www.fugaku.r-ccs.riken.jp/doc_root/ja/manuals/tcsds-1.2.34/lang/Tool/j2ul-2568-01z0.pdf)
+-[プロファイラ使用手引書](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/manuals/tcsds-1.2.34/lang/Tool/j2ul-2568-01z0.pdf)
 
 -https://www.fugaku.r-ccs.riken.jp/faq/20220301_01
 以下のものは、fipp/fappで性能を取得することはできません。
