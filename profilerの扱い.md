@@ -1,7 +1,6 @@
 -[プロファイラ使用手引書](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/manuals/tcsds-1.2.34/lang/Tool/j2ul-2568-01z0.pdf)
 
--https://www.fugaku.r-ccs.riken.jp/faq/20220301_01
-以下のものは、fipp/fappで性能を取得することはできません。
+-[以下のものは、fipp/fappで性能を取得することはできません。](https://www.fugaku.r-ccs.riken.jp/faq/20220301_01)
 
 1. 富士通コンパイラにて構築されていない一般のコマンドなどを測定対象にしている (例: hostname)
 2. シェルスクリプトを測定対象にしている (例: ワークフロー)
