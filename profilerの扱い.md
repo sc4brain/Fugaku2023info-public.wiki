@@ -1,0 +1,10 @@
+(プロファイラ使用手引書)>[https://www.fugaku.r-ccs.riken.jp/doc_root/ja/manuals/tcsds-1.2.34/lang/Tool/j2ul-2568-01z0.pdf]
+
+-https://www.fugaku.r-ccs.riken.jp/faq/20220301_01
+以下のものは、fipp/fappで性能を取得することはできません。
+
+1. 富士通コンパイラにて構築されていない一般のコマンドなどを測定対象にしている (例: hostname)
+2. シェルスクリプトを測定対象にしている (例: ワークフロー)
+3. system関数のようなプログラム内部でプロセスを生成している (例: 「京」などで提供されていたmsh)
+4. RPATH属性に言語系ライブラリパスを含んでいる (-Wl,-rpath,/opt/FJSVxtclanga/tcsds-1.2.34/lib64)
+5. pthreadによるthread並列をしている (-lpthread)
