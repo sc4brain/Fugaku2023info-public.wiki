@@ -13,16 +13,16 @@
 
 accountd -i
 個人のinode使用量がでる
- accountj -g hp230164
+ accountj -g ＜グループ名＞
 計算時間使用量がでる
 
-accountj -r 1 -h -g hp230164
+accountj -r 1 -h -g ＜グループ名＞
 グループの計算時間の使用量がrunningのものを含めて　ノード時間単位ででる
 
- chkdiskspace -g hp230164
-グループのディスクスペース利用がディスク毎に表示
+ chkdiskspace -g ＜グループ名＞
+グループのディスクスペース利用がディスク毎に表示  
 
-pwd -P 現在のディレクトリの実体を表示
+pwd -P 現在のディレクトリの実体を表示  
 
-フォルダ以下のinodeを調べる
+フォルダ以下のinodeを調べる  
  for dir in `ll|grep ^d|grep -v "\./"|awk '{print $9}'`; do echo  `find ./$dir -true|wc -l` `pwd`/$dir; done | sort -
