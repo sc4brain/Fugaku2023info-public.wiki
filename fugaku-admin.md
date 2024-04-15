@@ -11,16 +11,16 @@
 
 
 
-accountd -i
-個人のinode使用量がでる
- accountj -g ＜グループ名＞
-計算時間使用量がでる
+accountd -i  
+個人のinode使用量がでる  
+ accountj -g ＜グループ名＞  
+計算時間使用量がでる  
 
-accountj -r 1 -h -g ＜グループ名＞
-グループの計算時間の使用量がrunningのものを含めて　ノード時間単位ででる
+accountj -r 1 -h -g ＜グループ名＞  
+グループの計算時間の使用量がrunningのものを含めて　ノード時間単位ででる  
 
- chkdiskspace -g ＜グループ名＞
-グループのディスクスペース利用がディスク毎に表示  
+ chkdiskspace -g ＜グループ名＞  
+グループのディスクスペース利用がディスク毎に表示    
 
 pwd -P 現在のディレクトリの実体を表示  
 
