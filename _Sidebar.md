@@ -13,4 +13,5 @@ fugaku login info<br>
     * [Fugaku_user_manuals_infos](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_user_manuals_infos)
     * [PJsub_memos](https://github.com/sc4brain/Fugaku2023info-public/wiki/PJsub_memos)
     * [profilerの扱い](https://github.com/sc4brain/Fugaku2023info-public/wiki/profiler%E3%81%AE%E6%89%B1%E3%81%84)
-    * [python関係情報](https://github.com/sc4brain/Fugaku2023info-public/wiki/python%E9%96%A2%E4%BF%82%E6%83%85%E5%A0%B1)
+    * [python関係情報](https://github.com/sc4brain/Fugaku2023info-public/wiki/python%E9%96%A2%E4%BF%82%E6%83%85%E5%A0%B1)  
+    * [MPIEXEC 出力場所](https://github.com/sc4brain/Fugaku2023info-public/wiki/MPIEXEC-%E5%87%BA%E5%8A%9B%E5%A0%B4%E6%89%80)
