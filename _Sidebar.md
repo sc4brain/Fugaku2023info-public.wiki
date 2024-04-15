@@ -5,9 +5,12 @@ fugaku login info<br>
     *  [how_to_use_github wiki](https://github.com/sc4brain/Fugaku2023info-public/wiki/how_to_use_github-wiki)  
 
 * 富岳  
-  * [fugaku admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-admin)
-  * [fugaku login info](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-login-info)
-  * [Fugaku_developer_info](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_developer_info)
-  * [Fugaku_resorce_admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_resorce_admin)
-  * [Fugaku_storage_cache](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_storage_cache)
-  * [Fugaku_user_manuals_infos](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_user_manuals_infos)
+    * [fugaku admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-admin)
+    * [fugaku login info](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-login-info)
+    * [Fugaku_developer_info](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_developer_info)
+    * [Fugaku_resorce_admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_resorce_admin)
+    * [Fugaku_storage_cache](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_storage_cache)
+    * [Fugaku_user_manuals_infos](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_user_manuals_infos)
+    * [PJsub_memos](https://github.com/sc4brain/Fugaku2023info-public/wiki/PJsub_memos)
+    * [profilerの扱い](https://github.com/sc4brain/Fugaku2023info-public/wiki/profiler%E3%81%AE%E6%89%B1%E3%81%84)
+    * [python関係情報](https://github.com/sc4brain/Fugaku2023info-public/wiki/python%E9%96%A2%E4%BF%82%E6%83%85%E5%A0%B1)
