@@ -18,4 +18,4 @@
 -メタ文字のエスケープは\\ (かっこを閉じる場合は最初だけでよい） 
 -pre記法 行ごとはスペース4 or タブ  
 -code記法（pre記法の一行未満版）　バッククウォートで囲む  
- 
+1.[GitHub Wiki (personal plan)を個人用Wikiとして使ってみた話](https://muziyoshiz.hatenablog.com/entry/2015/08/19/013124)
