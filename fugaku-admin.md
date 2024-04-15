@@ -25,4 +25,4 @@ accountj -r 1 -h -g ＜グループ名＞
 pwd -P 現在のディレクトリの実体を表示  
 
 フォルダ以下のinodeを調べる  
-> for dir in `ll|grep ^d|grep -v "\./"|awk '{print $9}'`; do echo  `find ./$dir -true|wc -l` `pwd`/$dir; done | sort -
+> ` for dir in `ll|grep ^d|grep -v "\./"|awk '{print $9}'`; do echo  `find ./$dir -true|wc -l` `pwd`/$dir; done | sort -`
