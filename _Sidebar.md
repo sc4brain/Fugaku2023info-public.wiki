@@ -7,11 +7,11 @@ fugaku login info<br>
 * 富岳  
     * [fugaku admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-admin)　グループ管理系  
     * [fugaku login info](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-login-info)
-    * [Fugaku_developer_info](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_developer_info)　基本マニュアル  
+    * [Fugaku_developer_info](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_developer_info)　基本manual  
     * [Fugaku_resorce_admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_resorce_admin)
     * [Fugaku_storage_cache](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_storage_cache)
-    * [Fugaku_user_manuals_infos](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_user_manuals_infos)
-    * [PJsub_memos](https://github.com/sc4brain/Fugaku2023info-public/wiki/PJsub_memos)
+    * [Fugaku_user_manuals_infos](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_user_manuals_infos)雑多なもの
+    * [PJsub_memos](https://github.com/sc4brain/Fugaku2023info-public/wiki/PJsub_memos) 
     * [profilerの扱い](https://github.com/sc4brain/Fugaku2023info-public/wiki/profiler%E3%81%AE%E6%89%B1%E3%81%84)
     * [python関係情報](https://github.com/sc4brain/Fugaku2023info-public/wiki/python%E9%96%A2%E4%BF%82%E6%83%85%E5%A0%B1)  
     * [MPIEXEC 出力場所](https://github.com/sc4brain/Fugaku2023info-public/wiki/MPIEXEC-%E5%87%BA%E5%8A%9B%E5%A0%B4%E6%89%80)　　
