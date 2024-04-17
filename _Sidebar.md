@@ -5,7 +5,7 @@ fugaku login info<br>
     *  [how_to_use_github wiki](https://github.com/sc4brain/Fugaku2023info-public/wiki/how_to_use_github-wiki)  
 
 * 富岳  
-    * [fugaku admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-admin)
+    * [fugaku admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-admin)　グリープ管理系  
     * [fugaku login info](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-login-info)
     * [Fugaku_developer_info](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_developer_info)
     * [Fugaku_resorce_admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_resorce_admin)
