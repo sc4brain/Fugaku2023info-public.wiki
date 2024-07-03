@@ -67,6 +67,12 @@ $ spack info 詳細情報の表示<br>
 $ spack install インストール<br>
 $ spack uninstall アンインストール<br>
 
+## FAQ
+xos LPG 2002 - Failed to map HugeTLBfs for data/bss: がでる場合  
+export LD_LIBRARY_PATH=/lib64:$LD_LIBRARY_PATH　で無視できます。  
+
+
+
 
 # 参考ページ　　<br>
 ## マニュアル類<br>
