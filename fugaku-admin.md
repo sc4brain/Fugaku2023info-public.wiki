@@ -35,3 +35,4 @@ https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/support_tool/3_SystemM
 - pjstat 
 1. history  
  pjstat --history day=10 --data  
+10日間の過去のジョブ投入を　,区切りで表示  
