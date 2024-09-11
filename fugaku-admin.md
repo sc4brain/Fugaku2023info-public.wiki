@@ -33,5 +33,5 @@ pwd -P 現在のディレクトリの実体を表示
 https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/support_tool/3_SystemManagement/3-1-7_AccountJ.html  
 
 - pjstat 
--- history
- pjstat --history day=10 --data
+1. history
+ pjstat --history day=10 --data  
