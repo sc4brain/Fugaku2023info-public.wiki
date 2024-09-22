@@ -26,6 +26,7 @@ pwd -P 現在のディレクトリの実体を表示
 
 フォルダ以下のinodeを調べる  
 > ` for dir in `ll|grep ^d|grep -v "\./"|awk '{print $9}'`; do echo  `find ./$dir -true|wc -l` `pwd`/$dir; done | sort -`
+http://tagutagu.com/blog/view/28  
 
 -通常  
  accountj -g グループ名 
