@@ -1,5 +1,9 @@
 -[プロファイラ使用手引書古い版](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/manuals/tcsds-1.2.34/lang/Tool/j2ul-2568-01z0.pdf)  
 -[プロファイラ使用手引書　最新版　2024/3](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/manuals/tcsds-1.2.40/lang/Tool/j2ul-2568-01z0.pdf)  
+- チューニング講習会資料
+-- [「富岳」利用セミナー（中級編）単体性能の最適化手法2（Part3）](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/guidances/Fugaku_tuning_seminar_part3_202409.pdf)
+-- [「富岳」利用セミナー（中級編）第二部 （Part2）](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/guidances/Fugaku_tuning_seminar_part2_202407.pdf)
+-- [「富岳」利用セミナー（中級編）第一部 （Part1）256P](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/guidances/Fugaku_tuning_seminar_part1_202406.pdf)
 - 第一部：プロファイラと単体性能の最適化手法1  
 第一部ではCPU単体性能最適化の中で特に重要な最適化手法である
 SIMD化、ソフトウェアパイプライニング、プリフェッチについて、
@@ -16,9 +20,7 @@ MPI通信に固有な事項を説明しています。
 第一部で取り上げなかったCPU単体性能のFortranでの各種最適化
 手法を取り上げます。
 
-- [「富岳」利用セミナー（中級編）単体性能の最適化手法2（Part3）](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/guidances/Fugaku_tuning_seminar_part3_202409.pdf)
-- [「富岳」利用セミナー（中級編）第二部 （Part2）](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/guidances/Fugaku_tuning_seminar_part2_202407.pdf)
-- [「富岳」利用セミナー（中級編）第一部 （Part1）256P](https://www.fugaku.r-ccs.riken.jp/doc_root/ja/guidances/Fugaku_tuning_seminar_part1_202406.pdf)
+
 
 -[以下のものは、fipp/fappで性能を取得することはできません。](https://www.fugaku.r-ccs.riken.jp/faq/20220301_01)
 
