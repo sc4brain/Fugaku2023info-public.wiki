@@ -27,6 +27,8 @@ pwd -P 現在のディレクトリの実体を表示
 フォルダ以下のinodeを調べる  
 > ` for dir in `ll|grep ^d|grep -v "\./"|awk '{print $9}'`; do echo  `find ./$dir -true|wc -l` `pwd`/$dir; done | sort -`
 http://tagutagu.com/blog/view/28  
+> find . |wc -l がわかりやすい.
+
 
 -通常  
  accountj -g グループ名 
@@ -37,3 +39,6 @@ https://www.fugaku.r-ccs.riken.jp/doc_root/ja/user_guides/support_tool/3_SystemM
 1. history  
  pjstat --history day=10 --data  
 10日間の過去のジョブ投入を　,区切りで表示  
+２. fulldata　　
+pjstat --data  
+,区切りのテクストとして表示される。これでファイル名がフルで表示できる。  
