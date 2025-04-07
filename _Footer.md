@@ -1,1 +1,1 @@
-<a href="#start-of-content">Back to Top</a>
+<a href="#start-of-content">Back to Top</a>　　* [[富岳利用者ポータル|https://www.fugaku.r-ccs.riken.jp/]]<br>
