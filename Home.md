@@ -4,3 +4,6 @@ wiki https://github.com/sc4brain/Fugaku2023info-public/wiki <br>
 公開に問題がある情報は<br>  
 https://github.com/sc4brain/Fugaku2023-info-local/ におき  
 差支えがない場合　公開していきます。
+
+なお
+* [[富岳利用者ポータル|https://www.fugaku.r-ccs.riken.jp/]]<br>
