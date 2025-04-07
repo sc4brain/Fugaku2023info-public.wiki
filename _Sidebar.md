@@ -4,10 +4,10 @@ fugaku login info<br>
     *  [GIT TIPS](https://github.com/sc4brain/Fugaku2023info-public/wiki/GIT-TIPS)  
     *  [how_to_use_github wiki](https://github.com/sc4brain/Fugaku2023info-public/wiki/how_to_use_github-wiki)  
     *  [sand box](https://github.com/sc4brain/Fugaku2023info-public/wiki/sand-box)
-* 富岳  
+* 富岳 
+    * [fugaku login info](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-login-info)
     * [言語関係・モジュール](https://github.com/sc4brain/Fugaku2023info-public/wiki/%E8%A8%80%E8%AA%9E%E7%92%B0%E5%A2%83%E3%83%BB%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB) 期毎の言語環境入れ替え等  
     * [fugaku admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-admin)　グループ管理系  
-    * [fugaku login info](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-login-info)
     * [Fugaku_developer_info](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_developer_info)　基本manual  
     * [Fugaku_user_manuals_infos](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_user_manuals_infos)雑多なもの
     * [Fugaku_resorce_admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_resorce_admin)
