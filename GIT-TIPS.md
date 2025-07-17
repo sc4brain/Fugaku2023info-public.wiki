@@ -11,7 +11,8 @@ https://gotohayato.com/content/104/
 ------
 git clean -fd untracked file の全削除 
 
-git reset --hard　trackedファイルの巻き戻し。　
+git reset --hard　trackedファイルの巻き戻し。 
+
 -----
 [git push時のユーザー名とパスワード入力を省略する](https://qiita.com/does_not_exist/items/78932ad77c4033575420) 
 ローカルリポジトリの.git/configでoriginの設定を変更する。　
