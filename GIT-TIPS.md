@@ -4,10 +4,8 @@
  
 ---- 
 
-Gitでソースを消す方法  
-https://qiita.com/yoichi22/items/71272835ebc3d1b57241  
-git clean のオプションについてのまとめ  
-https://gotohayato.com/content/104/  
+[Gitでソースを消す方法](https://qiita.com/yoichi22/items/71272835ebc3d1b57241)  
+[git clean のオプションについてのまとめ](https://gotohayato.com/content/104/)  
 ------
 git clean -fd untracked file の全削除 
 
