@@ -3,16 +3,20 @@
 [Git 演習](https://github.com/kaityo256/github) 
  
 ---- git push 
+```
 例　originに　localのfugaku_isend_devブランチ　を送る。  
  git push origin  fugaku_isend_dev  
 また　-u（--set-upstream）をつけることも可能。
  git -u push origin  fugaku_isend_dev 
 これをやると　以後　git push origin　だけでよくなる  
+```
 ---
 アップストリームブランチ（追跡ブランチ）のせってい  
+```
 git push origin myfeature     # まず push（-u なし）
 git branch --set-upstream-to=origin/myfeature  # 後から追跡設定
 git branch --set-upstream-to=origin/myfeature l2 #ローカルブランチ l2 に、リモート origin/myfeature を追跡ブランチとして設定　　
+```
  ----
 [Gitでソースを消す方法](https://qiita.com/yoichi22/items/71272835ebc3d1b57241)  
 [git clean のオプションについてのまとめ](https://gotohayato.com/content/104/)  
