@@ -30,7 +30,7 @@ git reset --hard　trackedファイルの巻き戻し。
 ローカルリポジトリの.git/configでoriginの設定を変更する。　
 ```
 [remote "origin"]
-	url = https://username:password@gitlab-hogehoge.git
+	url = https://username:pass-token@gitlab-hogehoge.git
 ```
 ---- 
 
