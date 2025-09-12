@@ -10,6 +10,10 @@
  git -u push origin  fugaku_isend_dev 
 これをやると　以後　git push origin　だけでよくなる  
 ```
+git pull 特定のローカルブランチに特定のリモートブランチの差分をpullする　　
+
+$ git pull origin add-whitespace-mode:test
+
 ---
 アップストリームブランチ（追跡ブランチ）のせってい  
 ```
