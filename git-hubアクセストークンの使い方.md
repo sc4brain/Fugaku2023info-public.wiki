@@ -8,7 +8,7 @@ git clone時にはusernameとパスワードの代わりにアクセストーク
 #　ローカルリポジトリからの短縮アクセス <br>
 ローカルに登録するリポジトリURLにユーザー名とトークンを含めることによってそれらの入力の手間を省くことが可能です<br> 
 すなわち <br> 
-git remote set-url origin https://USERNAME:TOKEN@元々のリモートURL<br> 
+git remote set-url origin https://USERNAME:TOKEN@元々の(sshでの)リモートURL<br> 
 　です。<br> 
 この場合　この操作をトークン更新毎に行う必要があります。 トークンが切れるとremote: Invalid username or token～のエラーが発生します。<br> 
 
