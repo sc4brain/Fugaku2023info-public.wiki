@@ -1,14 +1,14 @@
-* system
-** Wisteria-O(Odyssey) 
-ほぼ富岳互換 FCC/gcc 
-** Wisteria-A(Aquarius)
+* system  
+** Wisteria-O(Odyssey)   
+ほぼ富岳互換 FCC/gcc  
+** Wisteria-A(Aquarius)  
 インテル　nvidia gcc  
 
-* ログイン
+* ログイン  
 ssh [USERNAME]@wisteria.cc.u-tokyo.ac.jp (ログインノード)  * > > 
-* ジョブ実行
-** 基本はpsjub
-***aquarious 例　Aquarius用MPI並列ジョブ（Intel MPI）
+* ジョブ実行  
+** 基本はpsjub  
+***aquarious 例　Aquarius用MPI並列ジョブ（Intel MPI）  
 `#!/bin/sh`
 `#------ pjsub option --------#`
 `#PJM -L rscgrp=regular-a`
@@ -34,28 +34,28 @@ ssh [USERNAME]@wisteria.cc.u-tokyo.ac.jp (ログインノード)  * > >
 `mpiexec ./a.out`
 
 「regular-o」または「regular-a」を指定した場合は、ノード数に応じて自動的にリソースグループが選択されます。　　
-**inteactive　hob 例
+**inteactive　hob 例  
 
 `pjsub --interact -g group1 -L rscgrp=interactive-a,node=1　--mpi proc=36`
 `pjsub --interact -g group1 -L rscgrp=interactive-o,node=1 --mpi proc=48`
 
-** jupyterHub
+** jupyterHub  
 https://wisteria08.cc.u-tokyo.ac.jp:8000/jupyterhub/　　で仮想端末。  
 pysub [option] LINENO [,LINENO…][-LINENO]  
 で実行.  
-**Apache Guacamole 環境(vncserver)
+**Apache Guacamole 環境(vncserver)  
   
-* ストレージ領域
-** 今日ファイル領域（基本のプログラムとデータ）
+* ストレージ領域  
+** 今日ファイル領域（基本のプログラムとデータ）  
 ` /work/グループ名/ユーザー名`
  `/work/グループ名/share　シェア`
 homeディレクトリへのアクセスが計算ノードからは必須のときは　ホームをchhome コマンドで/work/グループ名/ユーザー名　などに設定する
-** 高速ファイルシステム
+** 高速ファイルシステム  
 `/data/scratch/グループ名/ユーザー名  temporal 一週間できえる`
 `/data/perm/グループ名/ユーザー名 　きえない`
 
-* コンパイラ
-** 環境設定
+* コンパイラ  
+** 環境設定  
 odysseyむけ  
 [username@wisteria01 work]$ module load odyssey  
 aquariusむけ  
@@ -70,11 +70,11 @@ aquariusむけ
 [username@wisteria01 work]$ module load ompi  
 （NVIDIA HPC SDK のコンパイラおよびOpenMPI ライブラリを使用する設定）  
 
-*mpiexec 
+*mpiexec  
 
-* プロファイラ
-表 6-1 Wisteria/BDEC-01 システムで利用可能な開発ツール一覧
-ソフトウェア名称 対象システム 概要
+* プロファイラ  
+表 6-1 Wisteria/BDEC-01 システムで利用可能な開発ツール一覧  
+ソフトウェア名称 対象システム 概要  
 プロファイラ Odyssey Fujitsu Development Studio の性能情報計測ツール  
 並列実行デバッガ Odyssey Fujitsu Development Studio のデバッグツール  
 統合開発環境 Odyssey Eclipse にFujitsu Development Studio 向け機能を拡張したコンパイル・ジョブ実行などを操作可能なツール  
