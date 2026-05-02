@@ -34,8 +34,10 @@ ssh [USERNAME]@wisteria.cc.u-tokyo.ac.jp (ログインノード)  * > >
 `mpiexec ./a.out`  
 
 「regular-o」または「regular-a」を指定した場合は、ノード数に応じて自動的にリソースグループが選択されます。　　
-**inteactive　hob 例  
-
+  
+  
+**inteactive　job 例    
+  
 `pjsub --interact -g group1 -L rscgrp=interactive-a,node=1　--mpi proc=36`
 `pjsub --interact -g group1 -L rscgrp=interactive-o,node=1 --mpi proc=48`
 
