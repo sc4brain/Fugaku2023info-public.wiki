@@ -10,28 +10,28 @@ ssh [USERNAME]@wisteria.cc.u-tokyo.ac.jp (ログインノード)  * > >
 ** 基本はpsjub  
 ***aquarious 例　Aquarius用MPI並列ジョブ（Intel MPI）  
 `#!/bin/sh`
-`#------ pjsub option --------#`
-`#PJM -L rscgrp=regular-a`
-`#PJM -L node=2`
-`#PJM --mpi proc=72`
-`#PJM -L elapse=1:00:00`
-`#PJM -g group1`
-`#PJM -j`
-`#------- Program execution -------#`
-`module load intel`
-`module load impi`
-`mpiexec.hydra ./a.out`
-*** odessey 例
-`#!/bin/sh`
-`#------ pjsub option --------#`
-`#PJM -L rscgrp=regular-o`
-`#PJM -L node=2`
-`#PJM --mpi proc=96`
-`#PJM -L elapse=1:00:00`
-`#PJM -g group1`
-`#PJM -j`
-`#------- Program execution -------#`
-`mpiexec ./a.out`
+`#------ pjsub option --------#`  
+`#PJM -L rscgrp=regular-a`  
+`#PJM -L node=2`  
+`#PJM --mpi proc=72`  
+`#PJM -L elapse=1:00:00`  
+`#PJM -g group1`  
+`#PJM -j`  
+`#------- Program execution -------#`  
+`module load intel`  
+`module load impi`  
+`mpiexec.hydra ./a.out`  
+*** odessey 例         
+`#!/bin/sh`  
+`#------ pjsub option --------#`  
+`#PJM -L rscgrp=regular-o`  
+`#PJM -L node=2`  
+`#PJM --mpi proc=96`  
+`#PJM -L elapse=1:00:00`  
+`#PJM -g group1`  
+`#PJM -j`  
+`#------- Program execution -------#`  
+`mpiexec ./a.out`  
 
 「regular-o」または「regular-a」を指定した場合は、ノード数に応じて自動的にリソースグループが選択されます。　　
 **inteactive　hob 例  
