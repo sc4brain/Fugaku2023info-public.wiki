@@ -20,8 +20,8 @@ fugaku login info<br>
 * [fugaku admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-admin)　グループ管理系  
 * [Fugaku_user_manuals_infos](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_user_manuals_infos)雑多なもの 
 F
+</details>
 <details>
-
 <summary>カスタマイズ </summary>
 
 * [Fugaku_resorce_admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_resorce_admin)
