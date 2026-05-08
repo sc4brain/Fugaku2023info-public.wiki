@@ -3,7 +3,7 @@
 
  * matlab > 利用支援ポータル 「ドキュメント閲覧」-「MATLAB 利用方法」のページにマニュアル 　
 
-* system  
+*system  
 ** Wisteria-O(Odyssey)   
 ほぼ富岳互換 FCC/gcc  
 ** Wisteria-A(Aquarius)  
