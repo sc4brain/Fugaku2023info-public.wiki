@@ -1,7 +1,7 @@
 *[top page](https://www.cc.u-tokyo.ac.jp/supercomputer/wisteria/service/)  
-** [利用支援ポータル](https://wisteria-www.cc.u-tokyo.ac.jp/cgi-bin/hpcportal.ja/index.cgi)  
+ * [利用支援ポータル](https://wisteria-www.cc.u-tokyo.ac.jp/cgi-bin/hpcportal.ja/index.cgi)  
 
-** matlab > 利用支援ポータル 「ドキュメント閲覧」-「MATLAB 利用方法」のページにマニュアル 　
+ * matlab > 利用支援ポータル 「ドキュメント閲覧」-「MATLAB 利用方法」のページにマニュアル 　
 
 * system  
 ** Wisteria-O(Odyssey)   
