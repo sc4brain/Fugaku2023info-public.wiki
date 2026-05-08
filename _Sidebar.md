@@ -36,4 +36,4 @@ F
 
 * [spack(local setting)](https://github.com/sc4brain/Fugaku2023info-public/wiki/spack(local-setting))
 * [python関係情報](https://github.com/sc4brain/Fugaku2023info-public/wiki/python%E9%96%A2%E4%BF%82%E6%83%85%E5%A0%B1) 
-   
+* [[東大Wisteria BDEC‐01 システム]] 
