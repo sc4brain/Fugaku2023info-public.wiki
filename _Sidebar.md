@@ -19,7 +19,7 @@ fugaku login info<br>
 * [Fugaku_developer_info](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_developer_info)　基本manual 
 * [fugaku admin](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-admin)　グループ管理系  
 * [Fugaku_user_manuals_infos](https://github.com/sc4brain/Fugaku2023info-public/wiki/Fugaku_user_manuals_infos)雑多なもの 
-</details>
+F
 <details>
 
 <summary>カスタマイズ </summary>
