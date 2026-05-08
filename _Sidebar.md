@@ -9,7 +9,9 @@ fugaku login info<br>
 *  [how_to_use_github wiki](https://github.com/sc4brain/Fugaku2023info-public/wiki/how_to_use_github-wiki)  
 *  [sand box](https://github.com/sc4brain/Fugaku2023info-public/wiki/sand-box)
 </details>　
+
 # 富岳　
+
 <details>
 
 <summary>基本 </summary>
