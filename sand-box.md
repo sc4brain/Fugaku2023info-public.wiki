@@ -24,7 +24,8 @@ https://notepm.jp/help/how-to-markdown <br>
 これは `code` です。　<br>
 これは<span style="color: red; ">赤文字</span>です<br>
 test 
-```test　　
+```
+
 
 # 折りたたみ  (detail summary)
 <details>
