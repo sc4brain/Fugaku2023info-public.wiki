@@ -1,9 +1,11 @@
 fugaku login info<br>
+<summary>git</summary>
 * git  
     * [git hubアクセストークンの使い方](https://github.com/sc4brain/Fugaku2023info-public/wiki/git-hub%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
     *  [GIT TIPS](https://github.com/sc4brain/Fugaku2023info-public/wiki/GIT-TIPS)  
     *  [how_to_use_github wiki](https://github.com/sc4brain/Fugaku2023info-public/wiki/how_to_use_github-wiki)  
     *  [sand box](https://github.com/sc4brain/Fugaku2023info-public/wiki/sand-box)
+</details>
 * 富岳 
     * [fugaku login info](https://github.com/sc4brain/Fugaku2023info-public/wiki/fugaku-login-info)
     * [言語関係・モジュール](https://github.com/sc4brain/Fugaku2023info-public/wiki/%E8%A8%80%E8%AA%9E%E7%92%B0%E5%A2%83%E3%83%BB%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB) 期毎の言語環境入れ替え等  
