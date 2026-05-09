@@ -43,8 +43,9 @@ ssh [USERNAME]@wisteria.cc.u-tokyo.ac.jp (ログインノード)  * > >
   
 **inteactive　job 例    
   
-`pjsub --interact -g group1 -L rscgrp=interactive-a,node=1　--mpi proc=36`
-`pjsub --interact -g group1 -L rscgrp=interactive-o,node=1 --mpi proc=48`
+`　~~pjsub --interact -g group1 -L rscgrp=interactive-a,node=1　--mpi proc=36~~　` 
+ `pjsub --interact --mpi "proc=36" -g hp230164a -L rscgrp=interactive-a, -L "node=1"` 
+`pjsub --interact -g group1 -L rscgrp=interactive-o,node=1 --mpi proc=48`  
 
 ** jupyterHub  
 https://wisteria08.cc.u-tokyo.ac.jp:8000/jupyterhub/　　で仮想端末。  
