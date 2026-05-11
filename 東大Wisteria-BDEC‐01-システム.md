@@ -13,8 +13,11 @@
 ssh [USERNAME]@wisteria.cc.u-tokyo.ac.jp (ログインノード)  * > > 
 * ジョブ実行  
 ** 基本はpsjub  
-***aquarious 例　Aquarius用MPI並列ジョブ（Intel MPI） 
+ 
 <details> 
+
+<summary>***aquarious 例　Aquarius用MPI並列ジョブ（Intel MPI）</summary>
+
 `#!/bin/sh`
 `#------ pjsub option --------#`  
 `#PJM -L rscgrp=regular-a`  
@@ -27,6 +30,7 @@ ssh [USERNAME]@wisteria.cc.u-tokyo.ac.jp (ログインノード)  * > >
 `module load intel`  
 `module load impi`  
 `mpiexec.hydra ./a.out`  
+
 </details>
 
 *** odessey 例         
