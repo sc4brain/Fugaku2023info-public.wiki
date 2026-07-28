@@ -74,9 +74,10 @@ homeディレクトリへのアクセスが計算ノードからは必須のと�
 
 * コンパイラ  
 ** 環境設定  
-odysseyむけ  
+*** odysseyむけ  
+
 [username@wisteria01 work]$ module load odyssey  
-aquariusむけ  
+*** aquariusむけ  
 [username@wisteria01 work]$ module load aquarius  
 のあと  
 [username@wisteria01 work]$ module load cuda  
