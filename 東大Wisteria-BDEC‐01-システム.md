@@ -33,8 +33,10 @@ ssh [USERNAME]@wisteria.cc.u-tokyo.ac.jp (ログインノード)  * > >
 `mpiexec.hydra ./a.out`  
 
 </details>
+<details> 
 
-*** odessey 例         
+<summary>*** odessey 例 </summary>
+        
 `#!/bin/sh`  
 `#------ pjsub option --------#`  
 `#PJM -L rscgrp=regular-o`  
@@ -45,7 +47,7 @@ ssh [USERNAME]@wisteria.cc.u-tokyo.ac.jp (ログインノード)  * > >
 `#PJM -j`  
 `#------- Program execution -------#`  
 `mpiexec ./a.out`  
-
+</details>
 「regular-o」または「regular-a」を指定した場合は、ノード数に応じて自動的にリソースグループが選択されます。　　
   
   
