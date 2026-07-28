@@ -89,9 +89,9 @@ homeディレクトリへのアクセスが計算ノードからは必須のと�
 [username@wisteria01 work]$ module load ompi  
 （NVIDIA HPC SDK のコンパイラおよびOpenMPI ライブラリを使用する設定）  
 
-*mpiexec  
+# 実行・mpiexec  
 
-* プロファイラ  
+# プロファイラ  
 表 6-1 Wisteria/BDEC-01 システムで利用可能な開発ツール一覧  
 ソフトウェア名称 対象システム 概要  
 プロファイラ Odyssey Fujitsu Development Studio の性能情報計測ツール  
