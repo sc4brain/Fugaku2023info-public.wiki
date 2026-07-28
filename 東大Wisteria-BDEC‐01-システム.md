@@ -8,6 +8,7 @@
 ほぼ富岳互換 FCC/gcc  
 ** Wisteria-A(Aquarius)  
 インテル　nvidia gcc  
+[ソフトウェア仕様](https://www.cc.u-tokyo.ac.jp/supercomputer/wisteria/system.php#software)  
 
 * ログイン  
 ssh [USERNAME]@wisteria.cc.u-tokyo.ac.jp (ログインノード)  * > > 
