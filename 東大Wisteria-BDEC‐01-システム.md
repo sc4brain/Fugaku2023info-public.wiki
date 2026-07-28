@@ -10,10 +10,10 @@
 インテル　nvidia gcc  
 [ソフトウェア仕様](https://www.cc.u-tokyo.ac.jp/supercomputer/wisteria/system.php#software)  
 
-* ログイン  
+# ログイン  
 ssh [USERNAME]@wisteria.cc.u-tokyo.ac.jp (ログインノード)  * > > 
-* ジョブ実行  
-** 基本はpsjub  
+# ジョブ実行  
+## 基本はpsjub  
  
 <details> 
 
@@ -51,33 +51,33 @@ ssh [USERNAME]@wisteria.cc.u-tokyo.ac.jp (ログインノード)  * > >
 「regular-o」または「regular-a」を指定した場合は、ノード数に応じて自動的にリソースグループが選択されます。　　
   
   
-**inteactive　job 例    
+## inteactive　job 例    
   
 ~~pjsub --interact -g group1 -L rscgrp=interactive-a,node=1　--mpi proc=36~~  
  `pjsub --interact --mpi "proc=36" -g hp230164a -L rscgrp=interactive-a, -L "node=1"`  
 `pjsub --interact -g group1 -L rscgrp=interactive-o,node=1 --mpi proc=48`  
 
-** jupyterHub  
+## jupyterHub  
 https://wisteria08.cc.u-tokyo.ac.jp:8000/jupyterhub/　　で仮想端末。  
 pysub [option] LINENO [,LINENO…][-LINENO]  
 で実行.  
 **Apache Guacamole 環境(vncserver)  
   
-* ストレージ領域  
-** 今日ファイル領域（基本のプログラムとデータ）  
+# ストレージ領域  
+## 今日ファイル領域（基本のプログラムとデータ）  
 ` /work/グループ名/ユーザー名`
  `/work/グループ名/share　シェア`
 homeディレクトリへのアクセスが計算ノードからは必須のときは　ホームをchhome コマンドで/work/グループ名/ユーザー名　などに設定する
-** 高速ファイルシステム  
+## 高速ファイルシステム  
 `/data/scratch/グループ名/ユーザー名  temporal 一週間できえる`
 `/data/perm/グループ名/ユーザー名 　きえない`
 
-* コンパイラ  
-** 環境設定  
-*** odysseyむけ  
+# コンパイラ  
+## 環境設定  
+### odysseyむけ  
 
 [username@wisteria01 work]$ module load odyssey  
-*** aquariusむけ  
+### aquariusむけ  
 [username@wisteria01 work]$ module load aquarius  
 のあと  
 [username@wisteria01 work]$ module load cuda  
