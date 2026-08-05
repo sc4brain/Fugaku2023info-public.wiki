@@ -2,7 +2,10 @@
  * [利用支援ポータル](https://wisteria-www.cc.u-tokyo.ac.jp/cgi-bin/hpcportal.ja/index.cgi)  
 
  * matlab > 利用支援ポータル 「ドキュメント閲覧」-「MATLAB 利用方法」のページにマニュアル 　
- * [第199回 お試しアカウント付き並列プログラミング講習会「Wisteria実践」（Aquariusは後半部）](https://www.cc.u-tokyo.ac.jp/events/lectures/199/20230214-2.pdf#page=29.00)  
+ * [第199回 お試しアカウント付き並列プログラミング講習会「Wisteria実践」（Aquariusは後半部）](https://www.cc.u-tokyo.ac.jp/events/lectures/199/20230214-2.pdf#page=29.00)   
+ * [2021 python導入](https://www.cc.u-tokyo.ac.jp/public/VOL23/No6/12_202111Python.pdf)
+ * [conda 備忘録: スパコンとUbuntuで Python環境構築](https://qiita.com/jsasaki/items/c807e155753468a0cfbc)   
+
 
 # system  
 ** Wisteria-O(Odyssey)   
